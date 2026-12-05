@@ -1,34 +1,65 @@
-name: Cherry art to wear
-Artist page: about the artist, first page or landing page.
-Design:
+css variables to use for the design(add variables of font size, but not by clamp, use rem)
+    :root {
+        --color-blue:#A5B8CF;
+        --color-pink:#E3BBB4;
+        --color-green:#72694A;
+        --color-cherry:#7D040C;
+        --color-text:rgb(14, 14, 14);
+        --color-text-muted:rgb(40, 48, 47);
+        --color-bg:#FAFAFA;
 
-Hero section:
-    a painting as the background
+        --font-family-en-head: 'Frauncase', sans-serif;
+        --font-family-en-body: 'Nunito', arial, sans-serif;
+        --font-family-ar-head: 'Lalezar', sans-serif;
+        --font-family-ar-body: 'Tajawal', arial, sans-serif;
 
-    text on the background(backdrop filter blurry, and gradient at the same time, from black to transparent form left to right):
-        about the artist(small text above the h1 with gradual color change): Latifa AlNuaimi(h1), daughter of a poet(h3 or something).
+        --padding: 10px;
+        --margin: 10px;
 
-(as the user scrolls, first the text and its background disappears without changing its places so the painting will become obvious,  then, whiel user keeps scrolling, the image being at its own placce, fades and another image comes to its place, and the next text with blurry backdrop filter comes from bottom to top on the image, the text of my story, the section bellow)
+    }
 
-My story section:
-    My Story:
+instruction:
+    the website should be both arabic and english, being changed by a button, and the layout shall turn rtl when arabic, same as fonts
+    the design shall be minimal with white spaces. border radiuses all 0
+    use flexbox to organize things
+    mobile first design
+    skip footer and top navbar
+    main color will be red, use other colors sparingly to make it look sweet and cool and not boaring. 
+    transitions should be all slow. 
+    sections should have border top and button with box shadow
 
-    Emirati artist whose practice combines abstract calligraphy, painting and sculpture.
+home page:
+    section hero(background is an image, artist name with big font)
+        Latifa AlNuaimi
+        لطيفة النعيمي
+        Emirati artist whose practice combines abstract calligraphy, painting and sculpture.
+        (two cta buttons, for shop, and about the artist)
 
-    “I paint the way a poem is read, slowly, then all at once. Each mark begins as a word I could not say, and ends as a shape you can feel.”
+    section about the artist(drawings are mostly square)
+        Latifa AlNuaimi is an Emirati artist based in the UAE. Her practice brings together abstract calligraphy, painting and sculpture, drawing on the expressive possibilities of Arabic letterforms.
+        (a drawing between texts for beauty)
+        Inspired by her father, the poet Rabee bin Yaqoot Alnuaimi, she approaches poetry as a source of imagery, feeling and artistic exploration, a conversation between language, gesture and visual rhythm.
+        (a drawing between texts for beauty)
+        Her abstract world gathers playful lines, soulful shapes and unexpected colour, spirals, moons and cherries in cream, red, blue and black.
+        (a drawing at end for beauty)
 
-    (the image and text disappearas again in the same way as previosu image, and the next article of text appear wiht new image, in the same way as the preiovus one)
 
-    Latifa AlNuaimi is an Emirati artist based in the UAE. Her practice brings together abstract calligraphy, painting and sculpture, drawing on the expressive possibilities of Arabic letterforms.
+    About the Collection
 
-    Inspired by her father, the poet Rabee bin Yaqoot Alnuaimi, she approaches poetry as a source of imagery, feeling and artistic exploration, a conversation between language, gesture and visual rhythm.
+        My father is a poet, and I grew up surrounded by his words. This collection is my answer to them. I didn't write poems, I painted what his poetry makes me feel. Every piece is a small piece of him, seen through my eyes.
+        Artist statement(small muted text)
 
-    Her abstract world gathers playful lines, soulful shapes and unexpected colour, spirals, moons and cherries in cream, red, blue and black.
+        a single row rotating div that products with cta and descriptions slowly move form left to right
 
-    (third image remains, and this time it scrolls normally after the text disappears)
+        “I paint the way a poem is read, slowly, then all at once. Each mark begins as a word I could not say, and ends as a shape you can feel.”
 
-Two sections marked "Coming Soon": the Horse Terrace Exhibition (with one image only) and Art Wear.
+        cta: see limmited editions, see socks, see headbands
 
-Contact: Instagram only, the Cherry To Wear page. No email on the site.
 
-For the look, I want it simple and minimal, with a naive, authentic art feel, like a small gallery. Not a standard template.
+    Exhibition
+        Traces of Freedom
+        Coming Soon
+
+
+
+

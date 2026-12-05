@@ -1,132 +1,259 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Cherry art to wear | Latifa AlNuaimi</title>
-  <meta name="description" content="Latifa AlNuaimi, Emirati artist. Abstract calligraphy, painting and sculpture.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latifa AlNuaimi</title>
   <link rel="stylesheet" href="./styles/main.css">
   <link rel="stylesheet" href="./styles/nav.css">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Lalezar&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap"
     rel="stylesheet">
-</head>
+
 
 <body>
-
   <div class="overlay" aria-hidden="true"></div>
-
-  <nav class="menu" id="menu" aria-hidden="true">
-    <a href="#story">Story</a>
-    <a href="#work">Work</a>
-    <a href="#contact">Contact</a>
-  </nav>
-
   <header class="top">
     <a class="logo" href="#top" aria-label="Cherry art to wear">
       <img src="./assets/image/Glossy Cherry Club Logo.png" alt="Cherry art to wear logo">
     </a>
 
     <div class="top-actions">
-      <button class="lang" type="button" aria-label="Change language">EN</button>
+      <button class="lang-toggle" id="lang-toggle" type="button">
+        <span class="lang lang-en">العربية</span>
+        <span class="lang lang-ar">English</span>
+      </button>
       <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
         <span></span>
         <span></span>
       </button>
     </div>
   </header>
-  <main>
 
-    <!-- Scroll story: hero + my story -->
-    <div class="story" id="story">
+  <nav class="menu" id="menu" aria-hidden="false">
+    <a href="#story">Story</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
-      <!-- Step 1: hero -->
-      <section class="step" id="hero" data-step="1">
-        <figure class="art">
-          <img class="img" src="./assets/image/1.png" alt="Abstract painting with cream, red and blue spirals"
-            width="1200" height="1200">
-          <figcaption class="tag">Cherry & the Sun</figcaption>
-        </figure>
-        <div class="txt">
-          <p class="kicker">About the artist</p>
-          <h1 class="title">Latifa AlNuaimi</h1>
-          <h3 class="sub">Daughter of a poet</h3>
+
+
+  <main class="page">
+
+    <!-- HERO -->
+    <section class="section section-hero" id="hero">
+      <img class="hero-image" src="./assets/image/1.jpg" alt="">
+      <div class="hero-content">
+        <div class="hero-title">
+          <h1 class="lang lang-en">Latifa AlNuaimi</h1>
+          <h3 class="lang lang-arabic">لطيفة النعيمي</h3>
+          <h1 class="lang lang-ar"">لطيفة النعيمي</h1>
+          <h3 class=" lang lang-english">Latifa AlNuaimi</h3><br>
         </div>
-      </section>
-
-      <!-- Step 2: my story, intro -->
-      <section class="step" id="my-story" data-step="2">
-        <figure class="art">
-          <img class="img" src="./assets/image/2.jpg" alt="Abstract painting with moons and cherries" width="1200"
-            height="1200">
-          <figcaption class="tag">Untitled II</figcaption>
-        </figure>
-        <div class="txt">
-          <h2 class="title">My Story</h2>
-          <p class="lead">Emirati artist whose practice combines abstract calligraphy, painting and sculpture.</p>
-          <blockquote class="quote">
-            <p>“I paint the way a poem is read, slowly, then all at once. Each mark begins as a word I could not say,
-              and ends as a shape you can feel.”</p>
-          </blockquote>
+        <p class="hero-subtitle">
+          <span class="lang lang-en">Emirati artist whose practice combines abstract calligraphy, painting and
+            sculpture.</span>
+          <span class="lang lang-ar">فنانة إماراتية تجمع في ممارستها بين الخط العربي التجريدي والرسم والنحت.</span>
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#shop">
+            <span class="lang lang-en">Shop</span>
+            <span class="lang lang-ar">تسوّق</span>
+          </a>
+          <a class="btn btn-outline" href="#about">
+            <span class="lang lang-en">About the Artist</span>
+            <span class="lang lang-ar">عن الفنانة</span>
+          </a>
         </div>
-      </section>
+      </div>
+    </section>
+    <section class="section section-about" id="about">
+      <div class="about-wrapper">
 
-      <!-- Step 3: my story, bio (image stays, then scrolls normally) -->
-      <section class="step" id="bio" data-step="3">
-        <figure class="art">
-          <img class="img" src="./assets/image/3.jpg" alt="Abstract calligraphy in black and red on cream" width="1200"
-            height="1200">
-          <figcaption class="tag">Cherry & the Moon</figcaption>
+        <p class="about-text">
+        <h3 class="lang lang-en">About Latifa AlNuaimi</h3>
+        <span class="lang lang-en">Latifa AlNuaimi is an Emirati artist based in the UAE. Her practice brings together
+          abstract calligraphy, painting and sculpture, drawing on the expressive possibilities of Arabic
+          letterforms.</span>
+        <h3 class="lang lang-ar">عن لطيفة النعيمي</h3>
+        <span class="lang lang-ar">لطيفة النعيمي فنانة إماراتية مقيمة في الإمارات. تجمع ممارستها بين الخط العربي
+          التجريدي والرسم والنحت، مستلهمةً الإمكانات التعبيرية للحرف العربي.</span>
+        </p>
+
+        <figure class="about-figure">
+          <img class="about-image" src="assets/image/2.jpg" alt="">
         </figure>
-        <div class="txt">
-          <p>Latifa AlNuaimi is an Emirati artist based in the UAE. Her practice brings together abstract calligraphy,
-            painting and sculpture, drawing on the expressive possibilities of Arabic letterforms.</p>
-          <p>Inspired by her father, the poet Rabee bin Yaqoot Alnuaimi, she approaches poetry as a source of imagery,
-            feeling and artistic exploration, a conversation between language, gesture and visual rhythm.</p>
-          <p>Her abstract world gathers playful lines, soulful shapes and unexpected colour, spirals, moons and cherries
-            in cream, red, blue and black.</p>
-        </div>
-      </section>
 
-    </div>
+        <p class="about-text">
+          <span class="lang lang-en">Inspired by her father, the poet Rabee bin Yaqoot Alnuaimi, she approaches poetry
+            as a source of imagery, feeling and artistic exploration, a conversation between language, gesture and
+            visual rhythm.</span>
+          <span class="lang lang-ar">مستوحاةً من والدها الشاعر ربيع بن يعقوب النعيمي، تتناول الشعر كمصدر للصور والمشاعر
+            والاستكشاف الفني، حوارًا بين اللغة والحركة والإيقاع البصري.</span>
+        </p>
 
-    <!-- Coming soon: exhibition -->
-    <section class="soon" id="exhibition">
-      <h2 class="title">Horse Terrace Exhibition</h2>
-      <p class="badge">Coming Soon</p>
-      <figure class="art">
-        <img class="img" src="./assets/image/4.jpg" alt="Horse Terrace exhibition" width="1200" height="1200"
-          loading="lazy">
-        <figcaption class="tag">Horse Terrace</figcaption>
-      </figure>
+        <figure class="about-figure">
+          <img class="about-image" src="assets/image/3.jpg" alt="">
+        </figure>
+
+        <p class="about-text">
+          <span class="lang lang-en">Her abstract world gathers playful lines, soulful shapes and unexpected colour,
+            spirals, moons and cherries in cream, red, blue and black.</span>
+          <span class="lang lang-ar">يجمع عالمها التجريدي خطوطًا مرحة وأشكالًا مفعمة بالروح وألوانًا غير متوقعة، حلزونات
+            وأهلّة وكرزًا بالكريمي والأحمر والأزرق والأسود.</span>
+        </p>
+
+        <figure class="about-figure">
+          <img class="about-image" src="assets/image/4.jpg" alt="">
+        </figure>
+
+      </div>
     </section>
 
-    <!-- Coming soon: art wear -->
-    <section class="soon" id="art-wear">
-      <h2 class="title">Art Wear</h2>
-      <p class="badge">Coming Soon</p>
+    <!-- ABOUT THE COLLECTION -->
+    <section class="section section-collection" id="shop">
+      <div class="collection-wrapper">
+
+        <h2 class="section-title">
+          <span class="lang lang-en">About the Collection</span>
+          <span class="lang lang-ar">عن المجموعة</span>
+        </h2>
+
+        <blockquote class="collection-statement">
+          <p class="collection-statement-text">
+            <span class="lang lang-en">My father is a poet, and I grew up surrounded by his words. This collection is my
+              answer to them. I didn't write poems, I painted what his poetry makes me feel. Every piece is a small
+              piece of him, seen through my eyes.</span>
+            <span class="lang lang-ar">والدي شاعر، ونشأتُ محاطةً بكلماته. هذه المجموعة جوابي عليها. لم أكتب قصائد، بل
+              رسمتُ ما يوقظه شعره فيّ. كل قطعة جزء صغير منه، مرئي بعيني.</span>
+          </p>
+          <cite class="collection-statement-label">
+            <span class="lang lang-en">Artist statement</span>
+            <span class="lang lang-ar">بيان الفنانة</span>
+          </cite>
+        </blockquote>
+
+        <!-- rotating products row -->
+        <div class="marquee">
+          <ul class="marquee-track" id="marquee-track">
+
+            <li class="product-card">
+              <img class="product-image" src="image/product-1.jpg" alt="">
+              <h3 class="product-name">
+                <span class="lang lang-en">Product name</span>
+                <span class="lang lang-ar">اسم المنتج</span>
+              </h3>
+              <p class="product-description">
+                <span class="lang lang-en">Short description.</span>
+                <span class="lang lang-ar">وصف قصير.</span>
+              </p>
+              <a class="btn btn-primary product-cta" href="#">
+                <span class="lang lang-en">View</span>
+                <span class="lang lang-ar">عرض</span>
+              </a>
+            </li>
+
+            <li class="product-card">
+              <img class="product-image" src="image/product-2.jpg" alt="">
+              <h3 class="product-name">
+                <span class="lang lang-en">Product name</span>
+                <span class="lang lang-ar">اسم المنتج</span>
+              </h3>
+              <p class="product-description">
+                <span class="lang lang-en">Short description.</span>
+                <span class="lang lang-ar">وصف قصير.</span>
+              </p>
+              <a class="btn btn-primary product-cta" href="#">
+                <span class="lang lang-en">View</span>
+                <span class="lang lang-ar">عرض</span>
+              </a>
+            </li>
+
+            <li class="product-card">
+              <img class="product-image" src="image/product-3.jpg" alt="">
+              <h3 class="product-name">
+                <span class="lang lang-en">Product name</span>
+                <span class="lang lang-ar">اسم المنتج</span>
+              </h3>
+              <p class="product-description">
+                <span class="lang lang-en">Short description.</span>
+                <span class="lang lang-ar">وصف قصير.</span>
+              </p>
+              <a class="btn btn-primary product-cta" href="#">
+                <span class="lang lang-en">View</span>
+                <span class="lang lang-ar">عرض</span>
+              </a>
+            </li>
+
+            <li class="product-card">
+              <img class="product-image" src="image/product-4.jpg" alt="">
+              <h3 class="product-name">
+                <span class="lang lang-en">Product name</span>
+                <span class="lang lang-ar">اسم المنتج</span>
+              </h3>
+              <p class="product-description">
+                <span class="lang lang-en">Short description.</span>
+                <span class="lang lang-ar">وصف قصير.</span>
+              </p>
+              <a class="btn btn-primary product-cta" href="#">
+                <span class="lang lang-en">View</span>
+                <span class="lang lang-ar">عرض</span>
+              </a>
+            </li>
+
+          </ul>
+        </div>
+
+        <p class="collection-quote">
+          <span class="lang lang-en">“I paint the way a poem is read, slowly, then all at once. Each mark begins as a
+            word I could not say, and ends as a shape you can feel.”</span>
+          <span class="lang lang-ar">«أرسم كما تُقرأ القصيدة، ببطء، ثم دفعة واحدة. كل خط يبدأ كلمةً لم أستطع قولها،
+            وينتهي شكلاً يمكنك أن تشعر به.»</span>
+        </p>
+
+        <div class="collection-actions">
+          <a class="btn btn-primary" href="#">
+            <span class="lang lang-en">See limited editions</span>
+            <span class="lang lang-ar">الإصدارات المحدودة</span>
+          </a>
+          <a class="btn btn-outline" href="#">
+            <span class="lang lang-en">See socks</span>
+            <span class="lang lang-ar">الجوارب</span>
+          </a>
+          <a class="btn btn-outline" href="#">
+            <span class="lang lang-en">See headbands</span>
+            <span class="lang lang-ar">عصابات الرأس</span>
+          </a>
+        </div>
+
+      </div>
     </section>
 
-    <!-- Contact -->
-    <section class="contact" id="contact">
-      <h2 class="title">Contact</h2>
-      <p>Say hello on Instagram.</p>
-      <a class="btn" href="https://www.instagram.com/" target="_blank" rel="noopener">@cherrytowear</a>
+    <!-- EXHIBITION -->
+    <section class="section section-exhibition" id="exhibition">
+      <div class="exhibition-wrapper">
+        <span class="exhibition-label">
+          <span class="lang lang-en">Exhibition</span>
+          <span class="lang lang-ar">معرض</span>
+        </span>
+        <h2 class="exhibition-title">
+          <span class="lang lang-en">Traces of Freedom</span>
+          <span class="lang lang-ar">آثار الحرية</span>
+        </h2>
+        <p class="exhibition-status">
+          <span class="lang lang-en">Coming Soon</span>
+          <span class="lang lang-ar">قريبًا</span>
+        </p>
+      </div>
     </section>
 
   </main>
 
-  <footer class="foot">
-    <small>&copy; Latifa AlNuaimi</small>
-  </footer>
-
-  <script src="./scripts/main.js" type="module"></script>
-  <script src="./scripts/nav.js" type="module"></script>
-
+  <script src="./scripts/main.js"></script>
+  <script src="./scripts/nav.js"></script>
 </body>
 
 </html>
