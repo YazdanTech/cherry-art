@@ -7,9 +7,9 @@
   --color-text-muted: rgb(40, 48, 47);
   --color-bg: #FAFAFA;
 
-  --font-family-en-head: 'Frauncase', sans-serif;
+  --font-family-en-head: 'Fraunces', sans-serif;
   --font-family-en-body: 'Nunito', arial, sans-serif;
-  --font-family-ar-head: 'Lalezar', sans-serif;
+  --font-family-ar-head: 'Fraunces', sans-serif;
   --font-family-ar-body: 'Tajawal', arial, sans-serif;
 
   --font-family-head: var(--font-family-en-head);
@@ -108,7 +108,7 @@ h3 {
   color: var(--color-cherry);
   padding: 5px 10px;
   border: none;
-  border-radius:999px;
+  border-radius: 999px;
   border: 1px solid var(--color-cherry);
   background-color: transparent;
   font-family: var(--font-family-body);
@@ -162,7 +162,7 @@ html[lang="ar"] .btn {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, var(--color-text-muted), rgba(0, 0, 0, 0.15));
+  background: linear-gradient(to bottom, var(--color-bg), rgba(255, 255, 255, 0.15));
 }
 
 .hero-content {
@@ -184,27 +184,27 @@ html[lang="ar"] .btn {
 }
 
 .hero-title .lang-en {
-  font-family: var(--font-family-en-body);
-  color: var(--color-bg);
+  font-family: var(--font-family-head);
+  color: var(--color-text);
   font-size: var(--font-size-3xl);
 }
 
 .hero-title .lang-ar {
-  font-family: var(--font-family-ar-body);
-  color: var(--color-bg);
+  font-family: var(--font-family-head);
+  color: var(--color-text);
   font-size: var(--font-size-3xl);
 }
 
 .hero-title .lang-english {
-  font-family: var(--font-family-en-body);
-  color: var(--color-bg);
+  font-family: var(--font-family-head);
+  color: var(--color-text);
   font-size: var(--font-size-lg);
 }
 
 .hero-title .lang-arabic {
-  font-family: var(--font-family-ar-body);
-  color: var(--color-bg);
-  font-size: var(--font-size-lg);
+  font-family: var(--font-family-head);
+  color: var(--color-text);
+  font-size: var(--font-size-xl);
 }
 
 html[lang="ar"] .hero-title .lang-arabic {
@@ -216,8 +216,10 @@ html[lang="en"] .hero-title .lang-english {
 }
 
 .hero-subtitle {
-  max-width: 32rem;
-  font-size: var(--font-size-md);
+  max-width: 38rem;
+  color: var(--color-text);
+  font-family: var(--font-family-head);
+  font-size: var(--font-size-lg);
 }
 
 .hero-actions {
@@ -271,9 +273,7 @@ html[lang="en"] .hero-title .lang-english {
   color: var(--color-text);
 }
 
-.about
-
-.about-figure {
+.about .about-figure {
   width: 100%;
   max-width: 22rem;
   aspect-ratio: 1 / 1;

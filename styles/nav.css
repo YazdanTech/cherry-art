@@ -10,13 +10,25 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+}
+
+/* blur moved here so the fixed drawer inside the header still works */
+.top::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   background: rgba(255, 255, 255, .164);
 }
 
-.logo { display: block; width: 50px; }
-.logo img { display: block; width: 100%; height: auto; }
+.logo, .top h3, .top-actions { position: relative; z-index: 2; }
+.logo {
+  width: 40px;
+  height: 40px;
+}
 
 .top-actions { display: flex; align-items: center; gap: .5rem; }
 
@@ -69,7 +81,7 @@
   top: 0;
   bottom: 0;
   left: 0;
-  z-index: 9;
+  z-index: 1;
   width: min(78%, 340px);
   display: flex;
   flex-direction: column;
@@ -117,5 +129,49 @@
 body.menu-open { overflow: hidden; }
 
 @media (min-width: 1024px) {
-  .top, .menu, .overlay { display: none; }
+  .top {
+    max-width: 1024px;
+    margin: 10px auto;
+    justify-content: flex-start;
+  }
+
+  .top h3 { margin: 0 0 0 .7rem; }
+  [dir="rtl"] .top h3 { margin: 0 .7rem 0 0; }
+
+  .burger,
+  .overlay { display: none; }
+
+  .menu,
+  [dir="rtl"] .menu {
+    position: static;
+    z-index: auto;
+    width: auto;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 0;
+    margin-inline-start: auto;
+    background: none;
+    box-shadow: none;
+    transform: none;
+    visibility: visible;
+    transition: none;
+  }
+
+  .menu a,
+  .menu-open .menu a {
+    font-size: 1rem;
+    padding: 0;
+    opacity: 1;
+    transform: none;
+    color: var(--color-text);
+    transition: color .3s ease;
+    transition-delay: 0s;
+  }
+
+  .menu a:hover { color: var(--color-cherry); }
+
+  .top-actions { margin-inline-start: 1.5rem; }
+
+  body.menu-open { overflow: auto; }
 }
