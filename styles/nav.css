@@ -4,12 +4,16 @@
   z-index: 10;
   margin: 10px;
   border-radius: 999px;
-  border: 1px solid var(--color-cherry);
+  border: 1px solid rgba(104, 104, 104, 0.541);
   height: 60px;
-  padding: .35rem .5rem .35rem 1.2rem;
+  padding: .35rem .8rem .35rem 1.2rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
+}
+
+.top h3 {
+  display:none;
 }
 
 /* blur moved here so the fixed drawer inside the header still works */
@@ -135,7 +139,7 @@ body.menu-open { overflow: hidden; }
     justify-content: flex-start;
   }
 
-  .top h3 { margin: 0 0 0 .7rem; }
+  .top h3 { margin: 0 0 0 .7rem; display:block; }
   [dir="rtl"] .top h3 { margin: 0 .7rem 0 0; }
 
   .burger,
